@@ -1,0 +1,160 @@
+2026-03-15 00:11:17.349 | INFO     | __main__:<module>:84 - Starting InsightCart backend server on http://localhost:3000 ...
+2026-03-15 00:11:19.304 | INFO     | __main__:<module>:84 - Starting InsightCart backend server on http://localhost:3000 ...
+2026-03-15 00:22:05.978 | INFO     | __main__:<module>:84 - Starting InsightCart backend server on http://localhost:3000 ...
+2026-03-15 00:22:37.711 | INFO     | __main__:<module>:84 - Starting InsightCart backend server on http://localhost:3000 ...
+2026-03-15 00:35:58.404 | INFO     | __main__:<module>:84 - Starting InsightCart backend server on http://localhost:3000 ...
+2026-03-15 00:35:59.837 | INFO     | __main__:<module>:84 - Starting InsightCart backend server on http://localhost:3000 ...
+2026-03-15 00:48:50.618 | INFO     | __main__:<module>:84 - Starting InsightCart backend server on http://localhost:3000 ...
+2026-03-15 00:48:52.284 | INFO     | __main__:<module>:84 - Starting InsightCart backend server on http://localhost:3000 ...
+2026-03-15 00:56:43.045 | INFO     | __main__:<module>:78 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 00:56:44.237 | INFO     | __main__:<module>:78 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 01:05:06.517 | INFO     | __main__:<module>:78 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 01:05:08.245 | INFO     | __main__:<module>:78 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 01:06:12.455 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 01:06:12.458 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/0g438YIZ
+2026-03-15 01:06:12.459 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 01:06:12.461 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/0g438YIZ
+2026-03-15 01:06:21.353 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2470436 bytes)
+2026-03-15 01:06:22.529 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 01:06:22.535 | DEBUG    | scraper:scrape_amazon:98 - Title: Fire-Boltt Axiom Round Smart Watch 1.43″...
+2026-03-15 01:06:22.541 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹2,499.
+2026-03-15 01:06:22.548 | DEBUG    | scraper:scrape_amazon:114 - Rating: 3.8 out of 5 stars
+2026-03-15 01:06:22.549 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 01:06:22.550 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 01:06:22.551 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 01:06:22.552 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 01:06:23.885 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 01:06:24.005 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 01:06:25.340 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 01:06:25.454 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 01:06:25.456 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 13 unique reviews.
+2026-03-15 01:06:25.457 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 01:06:25.461 | INFO     | __main__:analyze_product:48 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 01:07:21.228 | SUCCESS  | __main__:analyze_product:69 - Successfully sending payload back to frontend!
+2026-03-15 01:14:23.456 | INFO     | __main__:<module>:78 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 01:16:31.490 | INFO     | __main__:<module>:74 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 01:17:04.666 | INFO     | __main__:<module>:74 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 01:17:06.788 | INFO     | __main__:<module>:74 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 01:17:39.232 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 01:17:39.238 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/0g438YIZ
+2026-03-15 01:17:39.240 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 01:17:39.242 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/0g438YIZ
+2026-03-15 01:17:51.698 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2519649 bytes)
+2026-03-15 01:17:52.778 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 01:17:52.792 | DEBUG    | scraper:scrape_amazon:98 - Title: Fire-Boltt Axiom Round Smart Watch 1.43″...
+2026-03-15 01:17:52.803 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹2,499.
+2026-03-15 01:17:52.816 | DEBUG    | scraper:scrape_amazon:114 - Rating: 3.8 out of 5 stars
+2026-03-15 01:17:52.819 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 01:17:52.823 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 01:17:52.825 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 01:17:52.826 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 01:17:54.063 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 01:17:54.207 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 01:17:55.639 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 01:17:55.828 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 01:17:55.829 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 13 unique reviews.
+2026-03-15 01:17:55.830 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 01:17:55.832 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 01:17:57.441 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 01:18:00.662 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "Noise ColorFit Icon 2", "price": "₹2,499", "rating": "4.1 out of 5", "source": "AI Market Intelligence"},
+    {"name": "boAt Xtend Smart Watch", "price": "₹2,499", "rating": "4.2 out of 5", "source": "AI Market Intelligence"},
+    {"name": "realme Watch 3", "price": "₹2,499", "rating": "4.0 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 01:18:00.663 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 01:18:00.664 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 01:18:31.302 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 01:23:01.316 | INFO     | __main__:<module>:74 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 01:23:32.321 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 01:23:32.323 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/0g438YIZ
+2026-03-15 01:23:32.325 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 01:23:32.326 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/0g438YIZ
+2026-03-15 01:23:43.484 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2553956 bytes)
+2026-03-15 01:23:44.565 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 01:23:44.578 | DEBUG    | scraper:scrape_amazon:98 - Title: Fire-Boltt Axiom Round Smart Watch 1.43″...
+2026-03-15 01:23:44.586 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹2,499.
+2026-03-15 01:23:44.597 | DEBUG    | scraper:scrape_amazon:114 - Rating: 3.8 out of 5 stars
+2026-03-15 01:23:44.598 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 01:23:44.601 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 01:23:44.602 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 01:23:44.604 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 01:23:45.895 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 01:23:46.033 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 01:23:47.467 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 01:23:47.592 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 01:23:47.593 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 13 unique reviews.
+2026-03-15 01:23:47.594 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 01:23:47.597 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 01:23:49.185 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 01:23:53.409 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "Noise ColorFit Icon 2", "price": "₹2,499", "rating": "4.1 out of 5", "source": "AI Market Intelligence"},
+    {"name": "boAt Xtend Smart Watch", "price": "₹2,499", "rating": "4.2 out of 5", "source": "AI Market Intelligence"},
+    {"name": "realme Watch 3", "price": "₹2,499", "rating": "4.0 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 01:23:53.411 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 01:23:53.412 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 01:24:29.892 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 01:30:51.412 | INFO     | __main__:<module>:74 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 01:31:51.436 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 01:31:51.438 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/0g438YIZ
+2026-03-15 01:31:51.439 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 01:31:51.440 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/0g438YIZ
+2026-03-15 01:32:01.934 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2475231 bytes)
+2026-03-15 01:32:03.145 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 01:32:03.155 | DEBUG    | scraper:scrape_amazon:98 - Title: Fire-Boltt Axiom Round Smart Watch 1.43″...
+2026-03-15 01:32:03.168 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹2,499.
+2026-03-15 01:32:03.185 | DEBUG    | scraper:scrape_amazon:114 - Rating: 3.8 out of 5 stars
+2026-03-15 01:32:03.188 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 01:32:03.191 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 01:32:03.193 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 01:32:03.194 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 01:32:04.562 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 01:32:04.709 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 01:32:06.315 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 01:32:06.465 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 01:32:06.471 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 13 unique reviews.
+2026-03-15 01:32:06.473 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 01:32:06.476 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 01:32:08.094 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 01:32:10.818 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "Noise ColorFit Icon 2", "price": "₹2,499", "rating": "4.1 out of 5", "source": "AI Market Intelligence"},
+    {"name": "boAt Xtend Smart Watch", "price": "₹2,499", "rating": "4.2 out of 5", "source": "AI Market Intelligence"},
+    {"name": "realme Watch 3", "price": "₹2,499", "rating": "4.0 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 01:32:10.821 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 01:32:10.822 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 01:32:28.196 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 01:36:20.227 | INFO     | __main__:<module>:74 - Starting Python AI Backend on http://127.0.0.1:5000 ...
+2026-03-15 01:36:58.088 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 01:36:58.090 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/0g438YIZ
+2026-03-15 01:36:58.091 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 01:36:58.092 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/0g438YIZ
+2026-03-15 01:37:17.873 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2474375 bytes)
+2026-03-15 01:37:19.089 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 01:37:19.101 | DEBUG    | scraper:scrape_amazon:98 - Title: Fire-Boltt Axiom Round Smart Watch 1.43″...
+2026-03-15 01:37:19.109 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹2,499.
+2026-03-15 01:37:19.122 | DEBUG    | scraper:scrape_amazon:114 - Rating: 3.8 out of 5 stars
+2026-03-15 01:37:19.123 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 01:37:19.125 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 01:37:19.128 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 01:37:19.129 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 01:37:20.547 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 01:37:20.681 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 01:37:22.220 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 01:37:22.358 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 01:37:22.359 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 13 unique reviews.
+2026-03-15 01:37:22.359 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 01:37:22.361 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 01:37:23.940 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 01:37:28.861 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "boAt Xtend Round Dial Smart Watch with Alexa Built-in, 1.39\" AMOLED Display, Multiple Watch Faces, Stress Monitor, 14 Sports Modes, 5 ATM Water Resistance, SpO2, Sleep Tracking", "price": "₹2,499", "rating": "4.1 out of 5", "source": "AI Market Intelligence"},
+    {"name": "Noise ColorFit Icon 2 1.8\" Display with Bluetooth Calling, Premium Metal Finish, 100+ Sports Modes, Noise Health Suite, 7 Days Battery Life", "price": "₹2,199", "rating": "4.0 out of 5", "source": "AI Market Intelligence"},
+    {"name": "realme Watch 3 Pro 1.78\" AMOLED Display, Bluetooth Calling, SpO2 & Heart Rate Monitor, 110+ Sports Modes, 7 Days Battery Life", "price": "₹2,499", "rating": "4.2 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 01:37:28.863 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 01:37:28.864 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 01:37:40.562 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!

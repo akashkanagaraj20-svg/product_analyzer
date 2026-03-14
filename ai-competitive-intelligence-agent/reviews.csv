@@ -1,0 +1,13 @@
+product_id,review_text,rating,date
+PROD_01,"Battery life is terrible, died after 2 hours.",1,2023-10-01
+PROD_01,"Love the sound quality, but the battery requires constant charging.",3,2023-10-05
+PROD_01,Material feels cheap and durability is an issue. It broke fast.,2,2023-10-10
+PROD_01,"Amazing product! Sound is crystal clear, very happy.",5,2023-10-12
+PROD_01,"Shipping was very delayed, got it 2 weeks late.",2,2023-10-15
+PROD_01,"Best headphones ever, no complaints here. Material is premium.",5,2023-10-20
+PROD_01,Battery drains way too quickly on standby.,1,2023-10-22
+PROD_01,The durability of the hinges is extremely poor.,1,2023-10-25
+PROD_01,"Decent pair, but material quality could be upgraded for the price.",3,2023-10-28
+PROD_01,Battery issues ruin an otherwise good device.,2,2023-10-30
+PROD_01,Very positive experience! Easy setup and sounds great.,5,2023-11-01
+PROD_01,"Shipping delays aside, this is decent.",4,2023-11-05

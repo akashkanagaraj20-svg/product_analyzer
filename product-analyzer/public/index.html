@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insightcart - Smart Product Analysis & Market Intelligence</title>
+    <meta name="description" content="Insightcart provides deep product analysis, competitor intelligence, price comparison, and AI-powered strategic insights for e-commerce products.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+</head>
+<body>
+    <!-- ==================== WELCOME PAGE ==================== -->
+    <section id="welcome-page" class="page active">
+        <div class="welcome-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+
+        <div class="welcome-container">
+            <div class="welcome-content">
+                <div class="logo-section">
+                    <div class="logo-icon">
+                        <span class="material-icons-round">shopping_cart</span>
+                    </div>
+                    <h1 class="brand-name">
+                        <span class="brand-insight">Insight</span><span class="brand-cart">cart</span>
+                    </h1>
+                    <p class="brand-tagline">Smart Product Analysis & Market Intelligence</p>
+                </div>
+
+                <div class="welcome-features">
+                    <div class="feature-pill">
+                        <span class="material-icons-round">analytics</span>
+                        <span>Competitor Analysis</span>
+                    </div>
+                    <div class="feature-pill">
+                        <span class="material-icons-round">reviews</span>
+                        <span>Review Insights</span>
+                    </div>
+                    <div class="feature-pill">
+                        <span class="material-icons-round">currency_rupee</span>
+                        <span>Price Intelligence</span>
+                    </div>
+                    <div class="feature-pill">
+                        <span class="material-icons-round">psychology</span>
+                        <span>AI Strategy</span>
+                    </div>
+                </div>
+
+                <div class="welcome-controls">
+                    <div class="language-selector">
+                        <span class="material-icons-round lang-icon">translate</span>
+                        <select id="language-select" aria-label="Select Language">
+                            <option value="English">English</option>
+                            <option value="Hindi">हिन्दी (Hindi)</option>
+                            <option value="Tamil">தமிழ் (Tamil)</option>
+                            <option value="Telugu">తెలుగు (Telugu)</option>
+                            <option value="Kannada">ಕನ್ನಡ (Kannada)</option>
+                            <option value="Malayalam">മലയാളം (Malayalam)</option>
+                            <option value="Bengali">বাংলা (Bengali)</option>
+                            <option value="Marathi">मराठी (Marathi)</option>
+                            <option value="Gujarati">ગુજરાતી (Gujarati)</option>
+                            <option value="Punjabi">ਪੰਜਾਬੀ (Punjabi)</option>
+                            <option value="Urdu">اُردو (Urdu)</option>
+                            <option value="French">Français (French)</option>
+                            <option value="Spanish">Español (Spanish)</option>
+                            <option value="German">Deutsch (German)</option>
+                            <option value="Japanese">日本語 (Japanese)</option>
+                            <option value="Chinese">中文 (Chinese)</option>
+                        </select>
+                        <span class="material-icons-round chevron-icon">expand_more</span>
+                    </div>
+
+                    <button id="start-btn" class="btn-start" onclick="navigateToMain()">
+                        <span class="btn-start-text">Start Analysis</span>
+                        <span class="material-icons-round btn-start-arrow">arrow_forward</span>
+                    </button>
+                </div>
+
+                <div class="welcome-footer">
+                    <p>Powered by AI • Real-time Market Data • Multi-language Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MAIN ANALYSIS PAGE ==================== -->
+    <section id="main-page" class="page">
+        <div class="main-bg">
+            <div class="gradient-orb orb-4"></div>
+            <div class="gradient-orb orb-5"></div>
+        </div>
+
+        <!-- NAVBAR -->
+        <nav class="navbar">
+            <div class="nav-left" onclick="navigateToWelcome()" style="cursor:pointer;">
+                <div class="nav-logo-icon">
+                    <span class="material-icons-round">shopping_cart</span>
+                </div>
+                <span class="nav-brand"><span class="brand-insight">Insight</span><span class="brand-cart">cart</span></span>
+            </div>
+            <div class="nav-right">
+                <div class="nav-lang-badge" id="nav-lang-badge">
+                    <span class="material-icons-round">translate</span>
+                    <span id="selected-lang-display">English</span>
+                </div>
+                <button class="btn-back" onclick="navigateToWelcome()">
+                    <span class="material-icons-round">arrow_back</span>
+                    <span>Back</span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- INPUT SECTION -->
+        <div class="main-container">
+            <div class="input-section">
+                <div class="section-header">
+                    <h2>Analyze Your Product</h2>
+                    <p>Paste any product link below and let our AI engine analyze it for you</p>
+                </div>
+
+                <div class="input-card glass-card">
+                    <div class="input-field-wrapper">
+                        <span class="material-icons-round input-icon">link</span>
+                        <input type="url" id="product-link" placeholder="Paste product link here (e.g., https://www.amazon.in/dp/...)" required>
+                        <button class="paste-btn" id="paste-btn" onclick="pasteFromClipboard()" title="Paste from clipboard">
+                            <span class="material-icons-round">content_paste</span>
+                        </button>
+                    </div>
+
+                    <button class="btn-generate" id="generate-btn" onclick="generateAnalysis()">
+                        <span class="btn-generate-content" id="btn-generate-content">
+                            <span class="material-icons-round">auto_awesome</span>
+                            <span>Generate Analysis</span>
+                        </span>
+                        <div class="loader-ring hidden" id="loader-ring">
+                            <div></div><div></div><div></div><div></div>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- PROGRESS INDICATOR -->
+            <div id="progress-section" class="progress-section hidden">
+                <div class="progress-card glass-card">
+                    <div class="progress-header">
+                        <span class="material-icons-round spinning">sync</span>
+                        <h3>Analyzing Product...</h3>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="progress-step" id="step-scraping">
+                            <div class="step-indicator"></div>
+                            <span>Scraping product details & reviews</span>
+                        </div>
+                        <div class="progress-step" id="step-competitors">
+                            <div class="step-indicator"></div>
+                            <span>Finding competitors via Serper</span>
+                        </div>
+                        <div class="progress-step" id="step-analysis">
+                            <div class="step-indicator"></div>
+                            <span>AI analysis & strategy generation</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ERROR SECTION -->
+            <div id="error-section" class="error-section hidden">
+                <div class="error-card glass-card">
+                    <span class="material-icons-round error-icon">error_outline</span>
+                    <h3>Analysis Failed</h3>
+                    <p id="error-message">Something went wrong. Please check your API keys and try again.</p>
+                    <button class="btn-retry" onclick="retryAnalysis()">
+                        <span class="material-icons-round">refresh</span>
+                        <span>Try Again</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- RESULTS SECTION -->
+            <div id="results-section" class="results-section hidden">
+
+                <!-- Product Overview Card -->
+                <div class="result-card glass-card fade-up" id="product-card">
+                    <div class="card-header">
+                        <div class="card-icon teal">
+                            <span class="material-icons-round">inventory_2</span>
+                        </div>
+                        <div>
+                            <h3>Product Overview</h3>
+                            <p class="card-subtitle">Extracted product information</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="product-info-grid">
+                            <div class="info-item">
+                                <span class="info-label">Product Name</span>
+                                <span class="info-value" id="res-title">-</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Product Type</span>
+                                <span class="info-value" id="res-type">-</span>
+                            </div>
+                            <div class="info-item highlight-price">
+                                <span class="info-label">Price (₹ INR)</span>
+                                <span class="info-value price-tag" id="res-price">-</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Rating</span>
+                                <span class="info-value" id="res-rating">-</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Analysis Card -->
+                <div class="result-card glass-card fade-up delay-1" id="review-card">
+                    <div class="card-header">
+                        <div class="card-icon red">
+                            <span class="material-icons-round">rate_review</span>
+                        </div>
+                        <div>
+                            <h3>Review Analysis</h3>
+                            <p class="card-subtitle">Customer sentiment & feedback</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="sentiment-bar-container" id="sentiment-container">
+                            <!-- Populated by JS -->
+                        </div>
+                        <div class="reviews-list" id="reviews-list">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Competitor Analysis Card -->
+                <div class="result-card glass-card fade-up delay-2 full-width" id="competitor-card">
+                    <div class="card-header">
+                        <div class="card-icon teal">
+                            <span class="material-icons-round">groups</span>
+                        </div>
+                        <div>
+                            <h3>Competitor Analysis</h3>
+                            <p class="card-subtitle">Market competitors found via Serper</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="competitor-grid" id="competitor-grid">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Strategy Card -->
+                <div class="result-card glass-card fade-up delay-3 full-width highlight-strategy" id="strategy-card">
+                    <div class="card-header">
+                        <div class="card-icon gradient">
+                            <span class="material-icons-round">psychology</span>
+                        </div>
+                        <div>
+                            <h3>AI Strategic Insights</h3>
+                            <p class="card-subtitle">Powered by NVIDIA AI</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="ai-insights-content" id="ai-insights">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- New Analysis Button -->
+                <div class="new-analysis-wrapper">
+                    <button class="btn-new-analysis" onclick="resetAnalysis()">
+                        <span class="material-icons-round">add_circle</span>
+                        <span>New Analysis</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
