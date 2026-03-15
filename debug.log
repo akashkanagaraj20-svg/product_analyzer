@@ -158,3 +158,234 @@
 2026-03-15 01:37:28.863 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
 2026-03-15 01:37:28.864 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
 2026-03-15 01:37:40.562 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 02:15:36.515 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 02:15:36.523 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/0g438YIZ
+2026-03-15 02:15:36.525 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 02:15:36.530 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/0g438YIZ
+2026-03-15 02:15:47.484 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2470741 bytes)
+2026-03-15 02:15:48.525 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 02:15:48.537 | DEBUG    | scraper:scrape_amazon:98 - Title: Fire-Boltt Axiom Round Smart Watch 1.43″...
+2026-03-15 02:15:48.546 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹2,499.
+2026-03-15 02:15:48.557 | DEBUG    | scraper:scrape_amazon:114 - Rating: 3.8 out of 5 stars
+2026-03-15 02:15:48.559 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 02:15:48.560 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 02:15:48.561 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 02:15:48.563 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 02:15:49.691 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 02:15:49.796 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 02:15:50.862 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 02:15:50.968 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 02:15:50.969 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 13 unique reviews.
+2026-03-15 02:15:50.970 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 02:15:50.973 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 02:15:52.263 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 02:16:07.938 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "Noise ColorFit Icon 2", "price": "₹2,499", "rating": "4.1 out of 5", "source": "AI Market Intelligence"},
+    {"name": "boAt Xtend Smart Watch", "price": "₹2,499", "rating": "4.2 out of 5", "source": "AI Market Intelligence"},
+    {"name": "realme Watch 3", "price": "₹2,499", "rating": "4.0 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 02:16:07.940 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 02:16:07.941 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 02:16:12.066 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 02:55:20.152 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 02:55:20.153 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/04Ea7Gw3
+2026-03-15 02:55:20.154 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 02:55:20.155 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/04Ea7Gw3
+2026-03-15 02:55:31.789 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2417180 bytes)
+2026-03-15 02:55:33.229 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 02:55:33.238 | DEBUG    | scraper:scrape_amazon:98 - Title: Noise Buds N1 Pro Truly Wireless Earbuds...
+2026-03-15 02:55:33.242 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹1,599.
+2026-03-15 02:55:33.247 | DEBUG    | scraper:scrape_amazon:114 - Rating: 3.8 out of 5 stars
+2026-03-15 02:55:33.248 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 02:55:33.249 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/04Ea7Gw3. Pagination might fail.
+2026-03-15 02:55:33.250 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/04Ea7Gw3. Pagination might fail.
+2026-03-15 02:55:33.250 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/04Ea7Gw3
+2026-03-15 02:55:33.944 | DEBUG    | scraper:scrape_amazon:148 - Found 8 potential review blocks on page.
+2026-03-15 02:55:33.989 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/04Ea7Gw3
+2026-03-15 02:55:34.970 | DEBUG    | scraper:scrape_amazon:148 - Found 8 potential review blocks on page.
+2026-03-15 02:55:35.043 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 02:55:35.046 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 8 unique reviews.
+2026-03-15 02:55:35.048 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 02:55:35.050 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 02:55:36.350 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 02:55:43.304 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "boAt Airdopes 141 Pro", "price": "₹1,299", "rating": "4.1 out of 5", "source": "AI Market Intelligence"},
+    {"name": "realme Buds Wireless 3", "price": "₹1,799", "rating": "4.2 out of 5", "source": "AI Market Intelligence"},
+    {"name": "Crossbeats Evolve", "price": "₹1,499", "rating": "4.0 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 02:55:43.306 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 02:55:43.307 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 02:55:48.376 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 02:59:01.338 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 02:59:01.341 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/0i2eWevl
+2026-03-15 02:59:01.342 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 02:59:01.343 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/0i2eWevl
+2026-03-15 02:59:11.769 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (1943884 bytes)
+2026-03-15 02:59:12.317 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 02:59:12.324 | DEBUG    | scraper:scrape_amazon:98 - Title: Apple iPhone 15 (256 GB) - Black...
+2026-03-15 02:59:12.330 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹64,900.
+2026-03-15 02:59:12.335 | DEBUG    | scraper:scrape_amazon:114 - Rating: 4.5 out of 5 stars
+2026-03-15 02:59:12.335 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 02:59:12.336 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0i2eWevl. Pagination might fail.
+2026-03-15 02:59:12.337 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0i2eWevl. Pagination might fail.
+2026-03-15 02:59:12.338 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0i2eWevl
+2026-03-15 02:59:12.928 | DEBUG    | scraper:scrape_amazon:148 - Found 8 potential review blocks on page.
+2026-03-15 02:59:12.969 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0i2eWevl
+2026-03-15 02:59:13.560 | DEBUG    | scraper:scrape_amazon:148 - Found 8 potential review blocks on page.
+2026-03-15 02:59:13.600 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 02:59:13.602 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 8 unique reviews.
+2026-03-15 02:59:13.603 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 02:59:13.605 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 02:59:14.786 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 02:59:16.194 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "Samsung Galaxy S23 5G (256 GB) - Phantom Black", "price": "₹65,999", "rating": "4.4 out of 5", "source": "AI Market Intelligence"},
+    {"name": "Google Pixel 8 (256 GB) - Obsidian", "price": "₹69,999", "rating": "4.3 out of 5", "source": "AI Market Intelligence"},
+    {"name": "OnePlus 11 5G (256 GB) - Titan Black", "price": "₹61,999", "rating": "4.3 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 02:59:16.196 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 02:59:16.197 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 02:59:30.041 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 06:33:24.966 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 06:33:24.972 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/0g438YIZ
+2026-03-15 06:33:24.973 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 06:33:24.976 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/0g438YIZ
+2026-03-15 06:33:36.145 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2675156 bytes)
+2026-03-15 06:33:37.757 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 06:33:37.764 | DEBUG    | scraper:scrape_amazon:98 - Title: Fire-Boltt Axiom Round Smart Watch 1.43″...
+2026-03-15 06:33:37.771 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹2,499.
+2026-03-15 06:33:37.782 | DEBUG    | scraper:scrape_amazon:114 - Rating: 3.8 out of 5 stars
+2026-03-15 06:33:37.783 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 06:33:37.784 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 06:33:37.785 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/0g438YIZ. Pagination might fail.
+2026-03-15 06:33:37.786 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 06:33:38.851 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 06:33:38.978 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/0g438YIZ
+2026-03-15 06:33:40.159 | DEBUG    | scraper:scrape_amazon:148 - Found 13 potential review blocks on page.
+2026-03-15 06:33:40.279 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 06:33:40.281 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 13 unique reviews.
+2026-03-15 06:33:40.283 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 06:33:40.286 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 06:33:41.641 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 06:33:44.913 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "boAt Xtend Smart Watch with Alexa Built-in, 1.69\" Display, Stress Monitor, 14 Sports Modes, SpO2, Heart Rate Monitoring, 5 ATM Water Resistant - Active Black", "price": "₹2,499", "rating": "4.1 out of 5", "source": "AI Market Intelligence"},
+    {"name": "Noise ColorFit Icon 2 1.8\" Display with Bluetooth Calling, 100+ Sports Modes, Noise Health Suite, 10 Days Battery - Jet Black", "price": "₹2,499", "rating": "4.2 out of 5", "source": "AI Market Intelligence"},
+    {"name": "realme Watch 2 1.75\" Display with 60Hz Refresh Rate, 90 Sports Modes, SpO2, Heart Rate Monitor, IP68 Water Resistant - Black", "price": "₹2,499", "rating": "4.0 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 06:33:44.915 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 06:33:44.915 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 06:33:52.672 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 06:35:00.971 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 06:35:00.973 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/08KMFgG7
+2026-03-15 06:35:00.974 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 06:35:00.976 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/08KMFgG7
+2026-03-15 06:35:13.520 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2409088 bytes)
+2026-03-15 06:35:14.237 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 06:35:14.244 | DEBUG    | scraper:scrape_amazon:98 - Title: Samsung Galaxy M07 Mobile (Black, 4GB RA...
+2026-03-15 06:35:14.252 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹8,399.
+2026-03-15 06:35:14.260 | DEBUG    | scraper:scrape_amazon:114 - Rating: 4.2 out of 5 stars
+2026-03-15 06:35:14.261 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 06:35:14.262 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/08KMFgG7. Pagination might fail.
+2026-03-15 06:35:14.263 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/08KMFgG7. Pagination might fail.
+2026-03-15 06:35:14.264 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/08KMFgG7
+2026-03-15 06:35:15.034 | DEBUG    | scraper:scrape_amazon:148 - Found 9 potential review blocks on page.
+2026-03-15 06:35:15.096 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/08KMFgG7
+2026-03-15 06:35:15.871 | DEBUG    | scraper:scrape_amazon:148 - Found 9 potential review blocks on page.
+2026-03-15 06:35:15.952 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 06:35:15.954 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 9 unique reviews.
+2026-03-15 06:35:15.955 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 06:35:15.957 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 06:35:17.344 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 06:35:30.493 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "Redmi 12C (Royal Blue, 4GB RAM, 64GB Storage)", "price": "₹8,499", "rating": "4.2 out of 5", "source": "AI Market Intelligence"},
+    {"name": "Realme C51 (Mint Green, 4GB RAM, 64GB Storage)", "price": "₹8,999", "rating": "4.0 out of 5", "source": "AI Market Intelligence"},
+    {"name": "Vivo T3x 5G (Crimson Bliss, 4GB RAM, 128GB Storage)", "price": "₹8,499", "rating": "4.3 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 06:35:30.495 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 06:35:30.496 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 06:35:57.009 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 06:59:46.003 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 06:59:46.007 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://www.myntra.com/shirts/u.s.+polo+assn./u-s-polo-assn-men-white-cotton-classic-everyday-shirt/20384228/buy
+2026-03-15 06:59:46.007 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 06:59:46.009 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://www.myntra.com/shirts/u.s.+polo+assn./u-s-polo-assn-men-white-cotton-classic-everyday-shirt/20384228/buy
+2026-03-15 06:59:54.959 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (460167 bytes)
+2026-03-15 06:59:55.106 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 06:59:55.120 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 06:59:55.121 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://www.myntra.com/shirts/u.s.+polo+assn./u-s-polo-assn-men-white-cotton-classic-everyday-shirt/20384228/buy. Pagination might fail.
+2026-03-15 06:59:55.122 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://www.myntra.com/shirts/u.s.+polo+assn./u-s-polo-assn-men-white-cotton-classic-everyday-shirt/20384228/buy. Pagination might fail.
+2026-03-15 06:59:55.123 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://www.myntra.com/shirts/u.s.+polo+assn./u-s-polo-assn-men-white-cotton-classic-everyday-shirt/20384228/buy
+2026-03-15 06:59:55.769 | DEBUG    | scraper:scrape_amazon:148 - Found 0 potential review blocks on page.
+2026-03-15 06:59:55.770 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://www.myntra.com/shirts/u.s.+polo+assn./u-s-polo-assn-men-white-cotton-classic-everyday-shirt/20384228/buy
+2026-03-15 06:59:55.906 | DEBUG    | scraper:scrape_amazon:148 - Found 0 potential review blocks on page.
+2026-03-15 06:59:55.907 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://www.myntra.com/shirts/u.s.+polo+assn./u-s-polo-assn-men-white-cotton-classic-everyday-shirt/20384228/buy
+2026-03-15 06:59:56.055 | DEBUG    | scraper:scrape_amazon:148 - Found 0 potential review blocks on page.
+2026-03-15 06:59:56.056 | WARNING  | scraper:scrape_amazon:181 - Extraction Complete: 0 reviews found. Check debug_amazon_page.html.
+2026-03-15 06:59:56.057 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 06:59:56.058 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 06:59:56.059 | WARNING  | competitor_agent:get_genuine_competitors:12 - No product title provided. Returning generic placeholders.
+2026-03-15 06:59:56.061 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 07:00:08.864 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 07:00:42.398 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 07:00:42.400 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/08KMFgG7
+2026-03-15 07:00:42.402 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 07:00:42.403 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/08KMFgG7
+2026-03-15 07:00:53.800 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2409608 bytes)
+2026-03-15 07:00:54.539 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 07:00:54.548 | DEBUG    | scraper:scrape_amazon:98 - Title: Samsung Galaxy M07 Mobile (Black, 4GB RA...
+2026-03-15 07:00:54.556 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹8,399.
+2026-03-15 07:00:54.566 | DEBUG    | scraper:scrape_amazon:114 - Rating: 4.2 out of 5 stars
+2026-03-15 07:00:54.567 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 07:00:54.568 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/08KMFgG7. Pagination might fail.
+2026-03-15 07:00:54.569 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/08KMFgG7. Pagination might fail.
+2026-03-15 07:00:54.571 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/08KMFgG7
+2026-03-15 07:00:55.405 | DEBUG    | scraper:scrape_amazon:148 - Found 9 potential review blocks on page.
+2026-03-15 07:00:55.467 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/08KMFgG7
+2026-03-15 07:00:56.442 | DEBUG    | scraper:scrape_amazon:148 - Found 9 potential review blocks on page.
+2026-03-15 07:00:56.517 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 07:00:56.520 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 9 unique reviews.
+2026-03-15 07:00:56.522 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 07:00:56.526 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 07:00:58.029 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 07:01:00.350 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "Redmi 12C (Royal Blue, 4GB RAM, 64GB Storage)", "price": "₹8,499", "rating": "4.2 out of 5", "source": "AI Market Intelligence"},
+    {"name": "Realme C51 (Mint Green, 4GB RAM, 64GB Storage)", "price": "₹8,999", "rating": "4.1 out of 5", "source": "AI Market Intelligence"},
+    {"name": "Tecno Spark 10C (Elegant Black, 4GB RAM, 64GB Storage)", "price": "₹8,499", "rating": "4.0 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 07:01:00.352 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 07:01:00.353 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 07:01:06.018 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
+2026-03-15 07:04:51.298 | INFO     | __main__:analyze_product:26 - 🔥 CONNECTION SUCCESS: Received request at /analyze endpoint!
+2026-03-15 07:04:51.302 | INFO     | __main__:analyze_product:36 - Starting analysis for product: https://amzn.in/d/08KMFgG7
+2026-03-15 07:04:51.304 | INFO     | scraper:scrape_amazon:66 - ========== STARTING ULTIMATE SCRAPER PIPELINE ==========
+2026-03-15 07:04:51.305 | INFO     | scraper:fetch_html_with_proxy:39 - 🌐 Routing through ScraperAPI: https://amzn.in/d/08KMFgG7
+2026-03-15 07:05:03.990 | SUCCESS  | scraper:fetch_html_with_proxy:57 - ✅ Successfully fetched HTML (2296797 bytes)
+2026-03-15 07:05:05.288 | INFO     | scraper:scrape_amazon:92 - Extracting core product details...
+2026-03-15 07:05:05.300 | DEBUG    | scraper:scrape_amazon:98 - Title: Samsung Galaxy M07 Mobile (Black, 4GB RA...
+2026-03-15 07:05:05.309 | DEBUG    | scraper:scrape_amazon:108 - Price: ₹8,399.
+2026-03-15 07:05:05.323 | DEBUG    | scraper:scrape_amazon:114 - Rating: 4.2 out of 5 stars
+2026-03-15 07:05:05.324 | INFO     | scraper:scrape_amazon:117 - Starting Review Extraction...
+2026-03-15 07:05:05.326 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/08KMFgG7. Pagination might fail.
+2026-03-15 07:05:05.328 | WARNING  | scraper:_get_amazon_review_url:28 - Could not extract ASIN from https://amzn.in/d/08KMFgG7. Pagination might fail.
+2026-03-15 07:05:05.334 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/08KMFgG7
+2026-03-15 07:05:06.706 | DEBUG    | scraper:scrape_amazon:148 - Found 9 potential review blocks on page.
+2026-03-15 07:05:06.810 | INFO     | scraper:scrape_amazon:129 - Scanning for reviews on: https://amzn.in/d/08KMFgG7
+2026-03-15 07:05:08.649 | DEBUG    | scraper:scrape_amazon:148 - Found 9 potential review blocks on page.
+2026-03-15 07:05:08.756 | INFO     | scraper:scrape_amazon:126 - Hit max review limit (15). Stopping pagination.
+2026-03-15 07:05:08.759 | SUCCESS  | scraper:scrape_amazon:179 - Extraction Complete: Secured 9 unique reviews.
+2026-03-15 07:05:08.761 | INFO     | scraper:scrape_amazon:183 - ========== SCRAPE PIPELINE FINISHED ==========
+2026-03-15 07:05:08.764 | INFO     | competitor_agent:get_genuine_competitors:8 - 🕵️‍♂️ Initiating Semantic Competitor Analysis via GLM-4.7...
+2026-03-15 07:05:10.624 | DEBUG    | competitor_agent:get_genuine_competitors:47 - Sending strict competitor constraints to GLM-4.7...
+2026-03-15 07:05:17.337 | DEBUG    | competitor_agent:get_genuine_competitors:60 - Raw LLM Competitor Response:
+[
+    {"name": "Redmi 12C (Royal Blue, 4GB RAM, 64GB Storage)", "price": "₹8,499", "rating": "4.2 out of 5", "source": "AI Market Intelligence"},
+    {"name": "Realme C51 (Mint Green, 4GB RAM, 64GB Storage)", "price": "₹8,999", "rating": "4.1 out of 5", "source": "AI Market Intelligence"},
+    {"name": "Tecno Spark 10C (Elegant Black, 4GB RAM, 64GB Storage)", "price": "₹8,499", "rating": "4.0 out of 5", "source": "AI Market Intelligence"}
+]
+2026-03-15 07:05:17.340 | SUCCESS  | competitor_agent:get_genuine_competitors:67 - ✅ Successfully extracted 3 GENUINE competitors!
+2026-03-15 07:05:17.342 | INFO     | __main__:analyze_product:44 - Sending data to GLM-4.7 for strategy generation...
+2026-03-15 07:05:26.486 | SUCCESS  | __main__:analyze_product:65 - Successfully sending payload back to frontend!
